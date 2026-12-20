@@ -41,23 +41,37 @@ check("Dataset manifest declares CC-BY-4.0 and all 4 CSV resources", () => {
   }
 });
 
-check("Hardware benchmark rows >= 90 with per-field external source provenance", () => {
+check("Hardware benchmark rows >= 90 with exact per-field provenance and zero stale note contradictions", () => {
   assert.ok(hw.rows.length >= 90);
+  const byModel = new Map(hw.rows.map((r) => [`${r.brand} ${r.modelKey}`, r]));
   for (const r of hw.rows) {
     assert.ok(r.brand && r.modelKey, "brand and modelKey required");
     assert.ok(/^https?:\/\//i.test(r.primarySourceUrl), `Missing source URL for ${r.brand} ${r.modelKey}`);
     if (r.measuredUsableAcWh !== null) {
       assert.ok(/^https?:\/\//i.test(r.usableAcWhSourceUrl), `Missing usableAcWhSourceUrl for ${r.brand} ${r.modelKey}`);
+      assert.doesNotMatch(r.usableAcWhSourceUrl, /thdstatic|solar-input-limits|globalindustrial/i, `Suspect usableAcWhSourceUrl on ${r.modelKey}`);
+      assert.doesNotMatch(r.testConditionsNote || "", /no third-party ac idle\/usable meter found|measuredUsableAcWh left (?:null|not recorded|omitted)/i, `Stale note on ${r.modelKey}`);
     }
     if (r.acIdleWatts !== null) {
       assert.equal(r.idle24hWh, Math.round(r.acIdleWatts * 24), `24h idle math mismatch on ${r.modelKey}`);
       assert.ok(/^https?:\/\//i.test(r.acIdleSourceUrl), `Missing acIdleSourceUrl for ${r.brand} ${r.modelKey}`);
+      assert.doesNotMatch(r.acIdleSourceUrl, /thdstatic|solar-input-limits|globalindustrial/i, `Suspect acIdleSourceUrl on ${r.modelKey}`);
     }
     if (r.ratedCapacityWh && r.measuredUsableAcWh) {
       const expectedRatio = Number(((r.measuredUsableAcWh / r.ratedCapacityWh) * 100).toFixed(1));
       assert.equal(r.usableAcRatioPct, expectedRatio, `usableAcRatioPct mismatch on ${r.modelKey}`);
     }
   }
+  assert.match(byModel.get("EcoFlow DELTA 3 Max Plus")?.usableAcWhSourceUrl || "", /thetechnologyman\.com/i);
+  assert.match(byModel.get("EcoFlow DELTA 3 Max Plus")?.acIdleSourceUrl || "", /thetechnologyman\.com/i);
+  assert.match(byModel.get("EcoFlow DELTA Pro Ultra")?.usableAcWhSourceUrl || "", /hobotech\.tv/i);
+  assert.match(byModel.get("EcoFlow DELTA Pro Ultra")?.acIdleSourceUrl || "", /hobotech\.tv/i);
+  assert.match(byModel.get("Jackery Explorer 2000 v2")?.usableAcWhSourceUrl || "", /solarpowerauditor\.com/i);
+  assert.match(byModel.get("Jackery HomePower 3600 Plus")?.usableAcWhSourceUrl || "", /kilowattbench\.com/i);
+  assert.match(byModel.get("Anker SOLIX F3800")?.usableAcWhSourceUrl || "", /kilowattbench\.com/i);
+  assert.match(byModel.get("Zendure SolarFlow 800 Pro")?.usableAcWhSourceUrl || "", /smartzone\.de/i);
+  assert.match(byModel.get("BLUETTI Elite 200 V2")?.usableAcWhSourceUrl || "", /solarpowerguides\.com/i);
+  assert.match(byModel.get("BLUETTI Elite 200 V2")?.acIdleSourceUrl || "", /thesolarlab\.com/i);
 });
 
 check("Balcony storage RTE rows within physical bounds (65%–95%)", () => {
