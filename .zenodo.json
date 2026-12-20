@@ -1,0 +1,35 @@
+{
+  "title": "WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks (v2026.12)",
+  "upload_type": "dataset",
+  "description": "<p>Open, reproducible cross-brand datasets and deterministic physics reference code covering <strong>93 portable power stations, home backup units, and European plug-in balcony storage systems</strong>, <strong>569 live 4-market SKUs (US, CA, UK, DE)</strong>, and <strong>27 standardized residential appliance load profiles</strong> (snapshot 2026-12-20).</p><p><strong>Transparency Notice (No In-House Physical Lab):</strong> WattMetrik does not operate an in-house physical testing laboratory. Every hardware record explicitly separates official manufacturer datasheet URLs, linked independent third-party meter tests, and deterministic physics equations. Zero affiliate URLs or commercial rankings appear anywhere in this archive.</p><p>Interactive explorer: <a href=\"https://wattmetrik.com/benchmarks/\">https://wattmetrik.com/benchmarks/</a> (DE: <a href=\"https://wattmetrik.com/de/benchmarks/\">https://wattmetrik.com/de/benchmarks/</a>).</p>",
+  "creators": [
+    {
+      "name": "WattMetrik Open Energy Benchmarks",
+      "affiliation": "WattMetrik"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "portable power station",
+    "LiFePO4 battery efficiency",
+    "AC inverter idle power",
+    "balcony solar storage",
+    "Balkonkraftwerk Speicher",
+    "residential appliance load profiles",
+    "open energy dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://wattmetrik.com/benchmarks/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://wattmetrik.com/methodology/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
+}
