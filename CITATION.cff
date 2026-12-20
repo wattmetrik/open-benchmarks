@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these datasets or reference physics equations, please cite this release."
+type: dataset
+title: "WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks"
+version: "2026.12"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://wattmetrik.com/benchmarks/"
+repository-code: "https://github.com/wattmetrik/open-benchmarks"
+authors:
+  - name: "WattMetrik Open Energy Benchmarks"
+    website: "https://wattmetrik.com/methodology/"
+keywords:
+  - portable power station
+  - LiFePO4 battery efficiency
+  - AC inverter idle power
+  - balcony solar storage
+  - Balkonkraftwerk Speicher
+  - residential appliance load profiles
+  - open energy dataset

@@ -1,0 +1,56 @@
+{
+  "profile": "tabular-data-package",
+  "name": "wattmetrik-open-energy-benchmarks",
+  "title": "WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks",
+  "version": "2026.12",
+  "created": "2026-12-20T12:39:17.263Z",
+  "homepage": "https://wattmetrik.com/benchmarks/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "WattMetrik Open Energy Benchmarks",
+      "role": "publisher",
+      "path": "https://wattmetrik.com/methodology/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "power-station-efficiency-idle",
+      "path": "power-station-efficiency-idle.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "93-Model Power Station Usable AC Wh, Idle Tare & Per-Field Source Benchmark",
+      "rows": 93
+    },
+    {
+      "name": "balcony-storage-rte",
+      "path": "balcony-storage-rte.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "15-System European Balcony Storage Round-Trip Efficiency Benchmark",
+      "rows": 15
+    },
+    {
+      "name": "4market-cost-per-wh",
+      "path": "4market-cost-per-wh.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "US/CA/UK/DE 4-Market Energy Storage Cost-per-Wh Distribution (48V vs 12V/24V Split)",
+      "rows": 23
+    },
+    {
+      "name": "appliance-load-profiles",
+      "path": "appliance-load-profiles.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "27 Standardized Household Appliance Load & Surge Profiles",
+      "rows": 27
+    }
+  ]
+}

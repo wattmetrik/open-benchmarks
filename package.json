@@ -1,0 +1,19 @@
+{
+  "name": "wattmetrik-open-energy-benchmarks",
+  "version": "2026.12.0",
+  "description": "Open cross-brand datasets & reproducible deterministic physics equations for portable power stations, balcony solar storage, and residential appliance loads.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node scripts/verify-benchmarks.mjs",
+    "test": "node scripts/verify-benchmarks.mjs"
+  },
+  "homepage": "https://wattmetrik.com/benchmarks/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wattmetrik/open-benchmarks.git"
+  },
+  "license": "MIT AND CC-BY-4.0"
+}
