@@ -9,7 +9,11 @@ export const ENGINE_VERSION = "2.1";
 
 /**
  * 1. Real AC / DC Battery Runtime Equation (including fixed AC inverter idle draw).
- *    Runtime (h) = (Capacity_Wh * DoD * ColdDerating * Efficiency) / (Load_W + Idle_W)
+ *    usableWh    = Capacity_Wh * DoD * ColdDerating
+ *    P_batt      = (Load_W * DutyCycle) / Efficiency + Idle_W
+ *    Runtime (h) = usableWh / P_batt
+ *
+ *    Matches src/lib/physics/real-runtime.ts verbatim.
  */
 export function calculateRealRuntimeHours({
   capacityWh,
@@ -28,8 +32,9 @@ export function calculateRealRuntimeHours({
   const eff = mode === "dc" ? dcEfficiency : inverterEfficiency;
   const idle = mode === "dc" ? dcStandbyWatts : acIdleWatts;
   const effectiveLoadW = Math.max(0, loadWatts * dutyCycle);
-  const usableWh = capacityWh * dod * coldFactor * eff;
-  const totalDrawW = effectiveLoadW + idle;
+  const usableWh = capacityWh * dod * coldFactor;
+  const loadBatteryDrawW = effectiveLoadW / eff;
+  const totalDrawW = loadBatteryDrawW + idle;
   if (totalDrawW <= 0) return { usableWh: 0, runtimeHours: 0, idleSharePct: 0 };
   const runtimeHours = usableWh / totalDrawW;
   const idleSharePct = (idle / totalDrawW) * 100;

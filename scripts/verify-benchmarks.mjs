@@ -72,15 +72,28 @@ check("Hardware benchmark rows >= 90 with exact per-field provenance and zero st
   assert.match(byModel.get("Zendure SolarFlow 800 Pro")?.usableAcWhSourceUrl || "", /smartzone\.de/i);
   assert.match(byModel.get("BLUETTI Elite 200 V2")?.usableAcWhSourceUrl || "", /solarpowerguides\.com/i);
   assert.match(byModel.get("BLUETTI Elite 200 V2")?.acIdleSourceUrl || "", /thesolarlab\.com/i);
+  assert.equal(byModel.get("EcoFlow RIVER 2")?.acIdleWatts, null, "RIVER 2 unsourced 8.5W idle must remain null");
+  assert.equal(byModel.get("EcoFlow RIVER 2")?.usableAcRegionVoltage, "230V/50Hz");
+  assert.equal(byModel.get("EcoFlow DELTA 3")?.usableAcRegionVoltage, "230V/50Hz");
+  assert.equal(byModel.get("Anker SOLIX S2000")?.acIdleMethod, "manufacturer_datasheet");
+  for (const r of hw.rows) {
+    assert.doesNotMatch(r.testConditionsNote || "", /\bAudit:|\bTrust check:|\bleft null\b|\bset to null\b/i, `Internal edit artifact in ${r.modelKey}`);
+  }
 });
 
-check("Balcony storage RTE rows within physical bounds (65%–95%)", () => {
+check("Balcony storage RTE rows within physical bounds (65%–95%) and rteType cleanly separated", () => {
   assert.ok(balcony.rows.length >= 12);
+  let sawDcChain = false;
   for (const r of balcony.rows) {
     if (r.balconyRoundTripEfficiencyPct !== null) {
       assert.ok(r.balconyRoundTripEfficiencyPct >= 65 && r.balconyRoundTripEfficiencyPct <= 95);
+      assert.ok(["ac_round_trip", "dc_to_ac_chain"].includes(r.rteType), `Missing rteType on ${r.modelKey}`);
+      if (r.rteType === "dc_to_ac_chain") sawDcChain = true;
+      if (r.rteType === "ac_round_trip") assert.equal(sawDcChain, false, "AC round-trip rows must sort ahead of DC->AC chain rows");
     }
   }
+  const noah = balcony.rows.find((r) => r.modelKey === "NOAH 2000");
+  assert.equal(noah?.rteType, "dc_to_ac_chain");
 });
 
 check("4-market cost-per-Wh quartiles are strictly monotonic (min <= P25 <= median <= P75 <= max)", () => {
@@ -110,11 +123,14 @@ check("Zero affiliate URLs or merchant links across all datasets", () => {
   }
 });
 
-check("Physics reference vector: 2,048Wh LFP running 12W router on AC vs 12V DC", () => {
+check("Physics reference vector: 2,048Wh LFP running 12W router on AC vs 12V DC (matches real-runtime.ts)", () => {
   const ac = calculateRealRuntimeHours({ capacityWh: 2048, loadWatts: 12, mode: "ac", acIdleWatts: 18 });
   const dc = calculateRealRuntimeHours({ capacityWh: 2048, loadWatts: 12, mode: "dc", dcStandbyWatts: 0.8 });
-  assert.equal(ac.idleSharePct, 60.0); // 18W idle / 30W total = 60% wasted on AC idle!
-  assert.ok(dc.runtimeHours > ac.runtimeHours * 2.4, "12V DC must more than double runtime for 12W router");
+  assert.equal(ac.usableWh, 1884.2);
+  assert.equal(ac.runtimeHours, 58.97);
+  assert.equal(ac.idleSharePct, 56.3); // 18W idle / (12/0.86 + 18 = 31.95W) = 56.3% battery draw wasted on AC idle
+  assert.equal(dc.runtimeHours, 138.89);
+  assert.ok(dc.runtimeHours > ac.runtimeHours * 2.3, "12V DC must more than double runtime for 12W router");
 });
 
 check("Physics reference vector: 350W stationary 5 L/min oxygen concentrator (10h night)", () => {

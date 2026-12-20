@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "1.1",
+  "schemaVersion": "1.2",
   "dataset": "appliance-load-profiles",
-  "version": "2026.12",
+  "version": "2026.12.1",
   "snapshotTimestamp": "2026-12-20T12:39:17.263Z",
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,7 +15,7 @@
   "zenodoUrl": "https://zenodo.org/records/25452057",
   "description": "27 standardized household appliance running wattage, locked-rotor surge wattage, compressor duty cycles and DOE/EU Energy Label authority citations.",
   "rowCount": 27,
-  "disclaimer": "WattMetrik does not operate an in-house physical testing lab. Entries separate official manufacturer datasheet specifications (manufacturerSourceUrl) from linked public third-party metered measurements (usableAcWhSourceUrl / acIdleSourceUrl / balconyRteSourceUrl) and deterministic WattMetrik derived calculations (usableAcRatioPct, idle24hWh).",
+  "disclaimer": "WattMetrik does not operate an in-house physical testing lab. Entries separate official manufacturer datasheet specifications (manufacturerSourceUrl) from linked public third-party metered measurements (usableAcWhSourceUrl / acIdleSourceUrl / balconyRteSourceUrl), method tags (acIdleMethod, acIdleScope, balconyRteType), and WattMetrik derived model parameters (usableAcRatioPct, idle24hWh, and acInverterEfficiencyPct capped at 94% for runtime modeling when cell over-provisioning exceeds 86.5% usable/rated).",
   "rows": [
     {
       "enSlug": "refrigerator",

@@ -1,6 +1,6 @@
 {
   "name": "wattmetrik-open-energy-benchmarks",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "description": "Open cross-brand datasets & reproducible deterministic physics equations for portable power stations, balcony solar storage, and residential appliance loads.",
   "type": "module",
   "engines": {

@@ -1,6 +1,6 @@
-# Data Descriptor: WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks (v2026.12)
+# Data Descriptor: WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks (v2026.12.1)
 
-**Version:** 2026.12  
+**Version:** 2026.12.1  
 **Snapshot Timestamp:** `2026-12-20T12:39:17.263Z`  
 **Zenodo Archive (CERN):** https://zenodo.org/records/25452057 (Version DOI: `10.5281/zenodo.25452057` · Concept DOI: `10.5281/zenodo.25452056`)  
 **Public GitHub Repository:** https://github.com/wattmetrik/open-benchmarks  
@@ -26,7 +26,8 @@ This dataset aggregates publicly verifiable manufacturer datasheets, linked inde
 
 - **No First-Party Laboratory Testing:** WattMetrik does not run an in-house physical testing lab. Every numerical measurement in `power-station-efficiency-idle.csv` and `balcony-storage-rte.csv` is either:
   1. An official manufacturer specification (datasheet or user manual), or
-  2. A cited public third-party measurement (e.g., HTW Berlin *Stromspeicher-Inspektion*, StorageReview, Solar Power Guides, EnergieMagazin, Notebookcheck, HOBOTECH, The Solar Lab, Smartzone).
+  2. A cited public third-party measurement (e.g., StorageReview, HOBOTECH, The Solar Lab, Solar Power Guides, EnergieMagazin, Smartzone, Notebookcheck).
+- **Explicit Method & Parameter Attribution:** `power-station-efficiency-idle.csv` exposes `acIdleMethod`, `acIdleScope`, `usableAcRegionVoltage`, `acIdleRegionVoltage`, `balconyRteType`, and `acInverterEfficiencyOrigin` (`derived_from_usable_ac_wh`, `derived_capped_94pct`, or `third_party_reported`) so consumers can filter pure third-party meter subsets cleanly.
 - **100% Source Traceability:** All 93 hardware records include at least one external HTTP/HTTPS `primarySourceUrl` and `sourceCount`.
 - **Zero Commercial Contamination:** Aggregated market statistics in `4market-cost-per-wh.csv` report strictly segment-level sample counts and quantiles (`min`, `P25`, `median`, `P75`, `max`) with zero merchant URLs, affiliate links, or promotional codes.
 
@@ -47,7 +48,7 @@ Before release, `scripts/verify-benchmarks.mjs` enforces automated invariants:
 
 - **United States:** NFPA 70 (NEC Article 702.5 Optional Standby Systems, Article 690.7 PV Cold Voc), NFPA 99, U.S. DOE / EIA, ENERGY STAR, NEMA MG 1.
 - **Canada:** CSA C22.1 (Canadian Electrical Code, Part I, Sections 64 & 84), Natural Resources Canada (NRCan) PV potential datasets, Environment and Climate Change Canada climate normals.
-- **United Kingdom (GB):** The Electricity (Plug-in Solar Devices) Regulations (SI 2026/848), BS 7671:2018+A4:2026, ENA Engineering Recommendation G98, Ofgem Energy Price Cap.
+- **United Kingdom (GB):** The Plugs and Sockets etc. (Safety) Regulations 1994 and Electricity Safety, Quality and Continuity Regulations 2002 (Amendment) Regulations 2026 (SI 2026/848, 800 W AC max) & DESNZ Plug-in Solar Device Interim Product Specification v2, BS 7671:2018+A4:2026, ENA Engineering Recommendation G98, Ofgem Energy Price Cap.
 - **Germany:** Solarpaket I (`§ 8 Abs. 5a EEG`), DIN VDE V 0126-95:2025-12, VDE-AR-N 4105, DIN VDE 0100-721 (motorhomes/caravans), `§ 12 Abs. 3 UStG`, Bundesnetzagentur Marktstammdatenregister (MaStR), EU JRC PVGIS-SARAH3.
 
 ---
