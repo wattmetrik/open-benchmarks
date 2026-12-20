@@ -1,10 +1,14 @@
 {
   "profile": "tabular-data-package",
+  "id": "https://doi.org/10.5281/zenodo.25452057",
   "name": "wattmetrik-open-energy-benchmarks",
   "title": "WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks",
   "version": "2026.12",
   "created": "2026-12-20T12:39:17.263Z",
   "homepage": "https://wattmetrik.com/benchmarks/",
+  "repository": "https://github.com/wattmetrik/open-benchmarks",
+  "zenodoUrl": "https://zenodo.org/records/25452057",
+  "conceptDoi": "10.5281/zenodo.25452056",
   "licenses": [
     {
       "name": "CC-BY-4.0",

@@ -1,7 +1,10 @@
 # WattMetrik Open Energy Benchmarks (v2026.12)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452057.svg)](https://doi.org/10.5281/zenodo.25452057) [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](./LICENSE)
+
 Open, reproducible cross-brand datasets and deterministic physics reference code covering **93 portable power stations, home backup units, and European plug-in balcony storage systems**, **569 live 4-market SKUs (US / CA / UK / DE)**, and **27 standardized residential appliance load profiles**.
 
+- **Zenodo Archival Record (CERN):** [https://zenodo.org/records/25452057](https://zenodo.org/records/25452057) · **Version DOI:** [`10.5281/zenodo.25452057`](https://doi.org/10.5281/zenodo.25452057) · **Concept DOI (all versions):** [`10.5281/zenodo.25452056`](https://doi.org/10.5281/zenodo.25452056)
 - **Interactive Benchmark Explorer (EN):** https://wattmetrik.com/benchmarks/
 - **Interaktive Benchmarks (DE):** https://wattmetrik.com/de/benchmarks/
 - **Physics Methodology & Regulatory Citations:** https://wattmetrik.com/methodology/
@@ -71,9 +74,10 @@ If you use these datasets or reference equations in research, journalism, or eng
   title        = {{WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks (v2026.12)}},
   year         = 2026,
   month        = dec,
-  version      = {2026.12},
-  publisher    = {WattMetrik},
-  url          = {https://wattmetrik.com/benchmarks/},
+  version      = {v2026.12.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25452057},
+  url          = {https://doi.org/10.5281/zenodo.25452057},
   license      = {CC-BY-4.0}
 }
 ```
