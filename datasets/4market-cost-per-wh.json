@@ -2,17 +2,17 @@
   "schemaVersion": "1.2",
   "dataset": "4market-cost-per-wh",
   "version": "2026.12.1",
-  "snapshotTimestamp": "2026-12-20T12:39:17.263Z",
+  "snapshotTimestamp": "2026-12-21T00:23:56.650Z",
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "WattMetrik",
   "homepage": "https://wattmetrik.com/benchmarks/",
   "methodologyUrl": "https://wattmetrik.com/methodology/",
   "repositoryUrl": "https://github.com/wattmetrik/open-benchmarks",
-  "doi": "10.5281/zenodo.25452057",
-  "doiUrl": "https://doi.org/10.5281/zenodo.25452057",
+  "doi": "10.5281/zenodo.25466237",
+  "doiUrl": "https://doi.org/10.5281/zenodo.25466237",
   "conceptDoi": "10.5281/zenodo.25452056",
-  "zenodoUrl": "https://zenodo.org/records/25452057",
+  "zenodoUrl": "https://zenodo.org/records/25466237",
   "description": "Aggregated US, Canada, UK and Germany energy-storage price-per-Wh distribution (min, P25, median, P75, max) across capacity, voltage (48V vs 12V/24V) and category classes.",
   "rowCount": 23,
   "disclaimer": "WattMetrik does not operate an in-house physical testing lab. Entries separate official manufacturer datasheet specifications (manufacturerSourceUrl) from linked public third-party metered measurements (usableAcWhSourceUrl / acIdleSourceUrl / balconyRteSourceUrl), method tags (acIdleMethod, acIdleScope, balconyRteType), and WattMetrik derived model parameters (usableAcRatioPct, idle24hWh, and acInverterEfficiencyPct capped at 94% for runtime modeling when cell over-provisioning exceeds 86.5% usable/rated).",
@@ -23,13 +23,13 @@
       "segmentId": "portable_under_700wh",
       "segmentLabelEn": "Compact Portable (<700 Wh)",
       "segmentLabelDe": "Kompakt-Powerstations (<700 Wh)",
-      "skuCount": 31,
+      "skuCount": 28,
       "minCostPerWh": 0.49,
-      "p25CostPerWh": 0.77,
-      "medianCostPerWh": 0.87,
-      "p75CostPerWh": 1.105,
-      "maxCostPerWh": 1.56,
-      "snapshotDate": "2026-12-20"
+      "p25CostPerWh": 0.758,
+      "medianCostPerWh": 0.88,
+      "p75CostPerWh": 1.045,
+      "maxCostPerWh": 1.74,
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -37,13 +37,13 @@
       "segmentId": "portable_700_1499wh",
       "segmentLabelEn": "Mid-Tier 1 kWh Class (700–1,499 Wh)",
       "segmentLabelDe": "1-kWh-Klasse (700–1.499 Wh)",
-      "skuCount": 41,
+      "skuCount": 39,
       "minCostPerWh": 0.33,
       "p25CostPerWh": 0.54,
-      "medianCostPerWh": 0.7,
+      "medianCostPerWh": 0.73,
       "p75CostPerWh": 0.88,
-      "maxCostPerWh": 1.66,
-      "snapshotDate": "2026-12-20"
+      "maxCostPerWh": 1.44,
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -51,13 +51,13 @@
       "segmentId": "portable_1500_2999wh",
       "segmentLabelEn": "Home Backup 2 kWh Class (1,500–2,999 Wh)",
       "segmentLabelDe": "2-kWh-Heimklasse (1.500–2.999 Wh)",
-      "skuCount": 30,
-      "minCostPerWh": 0.35,
-      "p25CostPerWh": 0.482,
-      "medianCostPerWh": 0.6,
-      "p75CostPerWh": 0.765,
-      "maxCostPerWh": 1.19,
-      "snapshotDate": "2026-12-20"
+      "skuCount": 27,
+      "minCostPerWh": 0.32,
+      "p25CostPerWh": 0.46,
+      "medianCostPerWh": 0.58,
+      "p75CostPerWh": 0.75,
+      "maxCostPerWh": 1.11,
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -65,13 +65,13 @@
       "segmentId": "portable_3000wh_plus",
       "segmentLabelEn": "Heavy Whole-Home (3,000+ Wh)",
       "segmentLabelDe": "Großspeicher mobil (3.000+ Wh)",
-      "skuCount": 34,
-      "minCostPerWh": 0.13,
-      "p25CostPerWh": 0.48,
-      "medianCostPerWh": 0.515,
-      "p75CostPerWh": 0.655,
+      "skuCount": 28,
+      "minCostPerWh": 0.43,
+      "p25CostPerWh": 0.49,
+      "medianCostPerWh": 0.555,
+      "p75CostPerWh": 0.665,
       "maxCostPerWh": 0.98,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -85,7 +85,7 @@
       "medianCostPerWh": 0.17,
       "p75CostPerWh": 0.17,
       "maxCostPerWh": 0.3,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -93,13 +93,13 @@
       "segmentId": "home_backup_battery_12v_24v",
       "segmentLabelEn": "12V / 24V Deep-Cycle LiFePO4 Batteries",
       "segmentLabelDe": "12-V- / 24-V-Deep-Cycle-LiFePO4-Batterien",
-      "skuCount": 9,
+      "skuCount": 8,
       "minCostPerWh": 0.1,
-      "p25CostPerWh": 0.12,
+      "p25CostPerWh": 0.14,
       "medianCostPerWh": 0.16,
       "p75CostPerWh": 0.23,
       "maxCostPerWh": 0.49,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -113,7 +113,7 @@
       "medianCostPerWh": 0.52,
       "p75CostPerWh": 0.52,
       "maxCostPerWh": 0.52,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "US",
@@ -127,7 +127,7 @@
       "medianCostPerWh": 0.78,
       "p75CostPerWh": 0.78,
       "maxCostPerWh": 0.78,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "CA",
@@ -135,13 +135,13 @@
       "segmentId": "portable_under_700wh",
       "segmentLabelEn": "Compact Portable (<700 Wh)",
       "segmentLabelDe": "Kompakt-Powerstations (<700 Wh)",
-      "skuCount": 17,
+      "skuCount": 22,
       "minCostPerWh": 0.86,
-      "p25CostPerWh": 0.93,
-      "medianCostPerWh": 1.01,
-      "p75CostPerWh": 1.19,
-      "maxCostPerWh": 1.95,
-      "snapshotDate": "2026-12-20"
+      "p25CostPerWh": 0.99,
+      "medianCostPerWh": 1.06,
+      "p75CostPerWh": 1.32,
+      "maxCostPerWh": 2.25,
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "CA",
@@ -149,13 +149,13 @@
       "segmentId": "portable_700_1499wh",
       "segmentLabelEn": "Mid-Tier 1 kWh Class (700–1,499 Wh)",
       "segmentLabelDe": "1-kWh-Klasse (700–1.499 Wh)",
-      "skuCount": 23,
+      "skuCount": 18,
       "minCostPerWh": 0.51,
-      "p25CostPerWh": 0.7,
-      "medianCostPerWh": 0.84,
-      "p75CostPerWh": 1.06,
-      "maxCostPerWh": 1.61,
-      "snapshotDate": "2026-12-20"
+      "p25CostPerWh": 0.655,
+      "medianCostPerWh": 0.75,
+      "p75CostPerWh": 0.948,
+      "maxCostPerWh": 1.42,
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "CA",
@@ -163,13 +163,13 @@
       "segmentId": "portable_1500_2999wh",
       "segmentLabelEn": "Home Backup 2 kWh Class (1,500–2,999 Wh)",
       "segmentLabelDe": "2-kWh-Heimklasse (1.500–2.999 Wh)",
-      "skuCount": 16,
+      "skuCount": 18,
       "minCostPerWh": 0.52,
-      "p25CostPerWh": 0.672,
-      "medianCostPerWh": 0.755,
-      "p75CostPerWh": 0.935,
+      "p25CostPerWh": 0.613,
+      "medianCostPerWh": 0.73,
+      "p75CostPerWh": 0.877,
       "maxCostPerWh": 1.09,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "CA",
@@ -177,13 +177,13 @@
       "segmentId": "portable_3000wh_plus",
       "segmentLabelEn": "Heavy Whole-Home (3,000+ Wh)",
       "segmentLabelDe": "Großspeicher mobil (3.000+ Wh)",
-      "skuCount": 33,
-      "minCostPerWh": 0.49,
-      "p25CostPerWh": 0.62,
-      "medianCostPerWh": 0.73,
-      "p75CostPerWh": 0.84,
+      "skuCount": 30,
+      "minCostPerWh": 0.55,
+      "p25CostPerWh": 0.613,
+      "medianCostPerWh": 0.71,
+      "p75CostPerWh": 0.778,
       "maxCostPerWh": 1.06,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "CA",
@@ -197,7 +197,7 @@
       "medianCostPerWh": 0.27,
       "p75CostPerWh": 0.27,
       "maxCostPerWh": 0.27,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "UK",
@@ -211,7 +211,7 @@
       "medianCostPerWh": 0.71,
       "p75CostPerWh": 0.775,
       "maxCostPerWh": 2.22,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "UK",
@@ -219,13 +219,13 @@
       "segmentId": "portable_700_1499wh",
       "segmentLabelEn": "Mid-Tier 1 kWh Class (700–1,499 Wh)",
       "segmentLabelDe": "1-kWh-Klasse (700–1.499 Wh)",
-      "skuCount": 19,
+      "skuCount": 18,
       "minCostPerWh": 0.35,
       "p25CostPerWh": 0.48,
-      "medianCostPerWh": 0.55,
-      "p75CostPerWh": 0.655,
+      "medianCostPerWh": 0.53,
+      "p75CostPerWh": 0.663,
       "maxCostPerWh": 0.86,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "UK",
@@ -233,13 +233,13 @@
       "segmentId": "portable_1500_2999wh",
       "segmentLabelEn": "Home Backup 2 kWh Class (1,500–2,999 Wh)",
       "segmentLabelDe": "2-kWh-Heimklasse (1.500–2.999 Wh)",
-      "skuCount": 23,
+      "skuCount": 22,
       "minCostPerWh": 0.37,
-      "p25CostPerWh": 0.385,
-      "medianCostPerWh": 0.44,
-      "p75CostPerWh": 0.525,
+      "p25CostPerWh": 0.378,
+      "medianCostPerWh": 0.425,
+      "p75CostPerWh": 0.538,
       "maxCostPerWh": 0.73,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "UK",
@@ -247,13 +247,13 @@
       "segmentId": "portable_3000wh_plus",
       "segmentLabelEn": "Heavy Whole-Home (3,000+ Wh)",
       "segmentLabelDe": "Großspeicher mobil (3.000+ Wh)",
-      "skuCount": 20,
+      "skuCount": 18,
       "minCostPerWh": 0.37,
-      "p25CostPerWh": 0.42,
+      "p25CostPerWh": 0.422,
       "medianCostPerWh": 0.5,
-      "p75CostPerWh": 0.568,
+      "p75CostPerWh": 0.575,
       "maxCostPerWh": 0.62,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "UK",
@@ -267,7 +267,7 @@
       "medianCostPerWh": 0.32,
       "p75CostPerWh": 0.32,
       "maxCostPerWh": 0.32,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "DE",
@@ -275,13 +275,13 @@
       "segmentId": "portable_under_700wh",
       "segmentLabelEn": "Compact Portable (<700 Wh)",
       "segmentLabelDe": "Kompakt-Powerstations (<700 Wh)",
-      "skuCount": 18,
+      "skuCount": 17,
       "minCostPerWh": 0.57,
       "p25CostPerWh": 0.69,
-      "medianCostPerWh": 0.76,
+      "medianCostPerWh": 0.74,
       "p75CostPerWh": 0.97,
       "maxCostPerWh": 1.27,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "DE",
@@ -289,13 +289,13 @@
       "segmentId": "portable_700_1499wh",
       "segmentLabelEn": "Mid-Tier 1 kWh Class (700–1,499 Wh)",
       "segmentLabelDe": "1-kWh-Klasse (700–1.499 Wh)",
-      "skuCount": 30,
+      "skuCount": 29,
       "minCostPerWh": 0.45,
       "p25CostPerWh": 0.49,
-      "medianCostPerWh": 0.69,
-      "p75CostPerWh": 0.827,
+      "medianCostPerWh": 0.7,
+      "p75CostPerWh": 0.83,
       "maxCostPerWh": 1.41,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "DE",
@@ -306,10 +306,10 @@
       "skuCount": 51,
       "minCostPerWh": 0.35,
       "p25CostPerWh": 0.45,
-      "medianCostPerWh": 0.54,
-      "p75CostPerWh": 0.64,
+      "medianCostPerWh": 0.55,
+      "p75CostPerWh": 0.645,
       "maxCostPerWh": 1.36,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "DE",
@@ -317,13 +317,13 @@
       "segmentId": "portable_3000wh_plus",
       "segmentLabelEn": "Heavy Whole-Home (3,000+ Wh)",
       "segmentLabelDe": "Großspeicher mobil (3.000+ Wh)",
-      "skuCount": 31,
+      "skuCount": 30,
       "minCostPerWh": 0.31,
-      "p25CostPerWh": 0.425,
+      "p25CostPerWh": 0.413,
       "medianCostPerWh": 0.49,
-      "p75CostPerWh": 0.59,
+      "p75CostPerWh": 0.573,
       "maxCostPerWh": 0.81,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     },
     {
       "market": "DE",
@@ -331,13 +331,13 @@
       "segmentId": "balcony_storage_system",
       "segmentLabelEn": "Plug-in Balcony Storage Systems (0% VAT DE)",
       "segmentLabelDe": "Balkonkraftwerk-Speicher (0 % MwSt. DE)",
-      "skuCount": 38,
+      "skuCount": 36,
       "minCostPerWh": 0.22,
-      "p25CostPerWh": 0.302,
+      "p25CostPerWh": 0.3,
       "medianCostPerWh": 0.365,
-      "p75CostPerWh": 0.458,
+      "p75CostPerWh": 0.463,
       "maxCostPerWh": 0.65,
-      "snapshotDate": "2026-12-20"
+      "snapshotDate": "2026-12-21"
     }
   ]
 }

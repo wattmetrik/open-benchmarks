@@ -2,7 +2,7 @@
 
 **Version:** 2026.12.1  
 **Snapshot Timestamp:** `2026-12-20T12:39:17.263Z`  
-**Zenodo Archive (CERN):** https://zenodo.org/records/25452057 (Version DOI: `10.5281/zenodo.25452057` · Concept DOI: `10.5281/zenodo.25452056`)  
+**Zenodo Archive (CERN):** https://zenodo.org/records/25466237 (Version DOI: `10.5281/zenodo.25466237` · Concept DOI: `10.5281/zenodo.25452056`)  
 **Public GitHub Repository:** https://github.com/wattmetrik/open-benchmarks  
 **Canonical Web Access:** https://wattmetrik.com/benchmarks/ (DE: https://wattmetrik.com/de/benchmarks/)  
 **License:** CC-BY-4.0 (Datasets) · MIT (Verification & Reference Physics Code)  

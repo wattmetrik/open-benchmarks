@@ -1,24 +1,24 @@
 market,currency,segmentId,segmentLabelEn,segmentLabelDe,skuCount,minCostPerWh,p25CostPerWh,medianCostPerWh,p75CostPerWh,maxCostPerWh,snapshotDate
-US,USD,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),31,0.49,0.77,0.87,1.105,1.56,2026-12-20
-US,USD,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),41,0.33,0.54,0.7,0.88,1.66,2026-12-20
-US,USD,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),30,0.35,0.482,0.6,0.765,1.19,2026-12-20
-US,USD,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),34,0.13,0.48,0.515,0.655,0.98,2026-12-20
-US,USD,home_backup_battery_48v,48V (51.2V) Bare Home & Server-Rack LiFePO4 Batteries,"48-V- (51,2-V-) LiFePO4-Heim- & Rack-Batterien",13,0.15,0.16,0.17,0.17,0.3,2026-12-20
-US,USD,home_backup_battery_12v_24v,12V / 24V Deep-Cycle LiFePO4 Batteries,12-V- / 24-V-Deep-Cycle-LiFePO4-Batterien,9,0.1,0.12,0.16,0.23,0.49,2026-12-20
-US,USD,home_backup_battery_other,Whole-Home Backup Battery Systems (Unclassified Voltage),Stationäre Heimspeicher-Batterien (ohne V-Klasse),1,0.52,0.52,0.52,0.52,0.52,2026-12-20
-US,USD,balcony_storage_system,Plug-in Balcony Storage Systems,Balkonkraftwerk-Speicher,1,0.78,0.78,0.78,0.78,0.78,2026-12-20
-CA,CAD,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),17,0.86,0.93,1.01,1.19,1.95,2026-12-20
-CA,CAD,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),23,0.51,0.7,0.84,1.06,1.61,2026-12-20
-CA,CAD,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),16,0.52,0.672,0.755,0.935,1.09,2026-12-20
-CA,CAD,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),33,0.49,0.62,0.73,0.84,1.06,2026-12-20
-CA,CAD,home_backup_battery_12v_24v,12V / 24V Deep-Cycle LiFePO4 Batteries,12-V- / 24-V-Deep-Cycle-LiFePO4-Batterien,1,0.27,0.27,0.27,0.27,0.27,2026-12-20
-UK,GBP,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),6,0.53,0.563,0.71,0.775,2.22,2026-12-20
-UK,GBP,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),19,0.35,0.48,0.55,0.655,0.86,2026-12-20
-UK,GBP,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),23,0.37,0.385,0.44,0.525,0.73,2026-12-20
-UK,GBP,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),20,0.37,0.42,0.5,0.568,0.62,2026-12-20
-UK,GBP,balcony_storage_system,Plug-in Balcony Storage Systems,Balkonkraftwerk-Speicher,3,0.27,0.295,0.32,0.32,0.32,2026-12-20
-DE,EUR,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),18,0.57,0.69,0.76,0.97,1.27,2026-12-20
-DE,EUR,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),30,0.45,0.49,0.69,0.827,1.41,2026-12-20
-DE,EUR,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),51,0.35,0.45,0.54,0.64,1.36,2026-12-20
-DE,EUR,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),31,0.31,0.425,0.49,0.59,0.81,2026-12-20
-DE,EUR,balcony_storage_system,Plug-in Balcony Storage Systems (0% VAT DE),Balkonkraftwerk-Speicher (0 % MwSt. DE),38,0.22,0.302,0.365,0.458,0.65,2026-12-20
+US,USD,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),28,0.49,0.758,0.88,1.045,1.74,2026-12-21
+US,USD,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),39,0.33,0.54,0.73,0.88,1.44,2026-12-21
+US,USD,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),27,0.32,0.46,0.58,0.75,1.11,2026-12-21
+US,USD,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),28,0.43,0.49,0.555,0.665,0.98,2026-12-21
+US,USD,home_backup_battery_48v,48V (51.2V) Bare Home & Server-Rack LiFePO4 Batteries,"48-V- (51,2-V-) LiFePO4-Heim- & Rack-Batterien",13,0.15,0.16,0.17,0.17,0.3,2026-12-21
+US,USD,home_backup_battery_12v_24v,12V / 24V Deep-Cycle LiFePO4 Batteries,12-V- / 24-V-Deep-Cycle-LiFePO4-Batterien,8,0.1,0.14,0.16,0.23,0.49,2026-12-21
+US,USD,home_backup_battery_other,Whole-Home Backup Battery Systems (Unclassified Voltage),Stationäre Heimspeicher-Batterien (ohne V-Klasse),1,0.52,0.52,0.52,0.52,0.52,2026-12-21
+US,USD,balcony_storage_system,Plug-in Balcony Storage Systems,Balkonkraftwerk-Speicher,1,0.78,0.78,0.78,0.78,0.78,2026-12-21
+CA,CAD,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),22,0.86,0.99,1.06,1.32,2.25,2026-12-21
+CA,CAD,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),18,0.51,0.655,0.75,0.948,1.42,2026-12-21
+CA,CAD,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),18,0.52,0.613,0.73,0.877,1.09,2026-12-21
+CA,CAD,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),30,0.55,0.613,0.71,0.778,1.06,2026-12-21
+CA,CAD,home_backup_battery_12v_24v,12V / 24V Deep-Cycle LiFePO4 Batteries,12-V- / 24-V-Deep-Cycle-LiFePO4-Batterien,1,0.27,0.27,0.27,0.27,0.27,2026-12-21
+UK,GBP,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),6,0.53,0.563,0.71,0.775,2.22,2026-12-21
+UK,GBP,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),18,0.35,0.48,0.53,0.663,0.86,2026-12-21
+UK,GBP,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),22,0.37,0.378,0.425,0.538,0.73,2026-12-21
+UK,GBP,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),18,0.37,0.422,0.5,0.575,0.62,2026-12-21
+UK,GBP,balcony_storage_system,Plug-in Balcony Storage Systems,Balkonkraftwerk-Speicher,3,0.27,0.295,0.32,0.32,0.32,2026-12-21
+DE,EUR,portable_under_700wh,Compact Portable (<700 Wh),Kompakt-Powerstations (<700 Wh),17,0.57,0.69,0.74,0.97,1.27,2026-12-21
+DE,EUR,portable_700_1499wh,"Mid-Tier 1 kWh Class (700–1,499 Wh)",1-kWh-Klasse (700–1.499 Wh),29,0.45,0.49,0.7,0.83,1.41,2026-12-21
+DE,EUR,portable_1500_2999wh,"Home Backup 2 kWh Class (1,500–2,999 Wh)",2-kWh-Heimklasse (1.500–2.999 Wh),51,0.35,0.45,0.55,0.645,1.36,2026-12-21
+DE,EUR,portable_3000wh_plus,"Heavy Whole-Home (3,000+ Wh)",Großspeicher mobil (3.000+ Wh),30,0.31,0.413,0.49,0.573,0.81,2026-12-21
+DE,EUR,balcony_storage_system,Plug-in Balcony Storage Systems (0% VAT DE),Balkonkraftwerk-Speicher (0 % MwSt. DE),36,0.22,0.3,0.365,0.463,0.65,2026-12-21

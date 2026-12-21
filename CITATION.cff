@@ -4,10 +4,10 @@ type: dataset
 title: "WattMetrik Open Portable Power Station, Balcony Storage & Appliance Load Benchmarks"
 version: "v2026.12.1"
 date-released: "2026-12-20"
-doi: "10.5281/zenodo.25452057"
+doi: "10.5281/zenodo.25466237"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25452057"
+    value: "10.5281/zenodo.25466237"
     description: "Zenodo archival DOI for release v2026.12.1"
   - type: doi
     value: "10.5281/zenodo.25452056"
